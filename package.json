@@ -1,0 +1,9 @@
+{
+  "name": "kazaki-razboiniki-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Сервер комнат для игры Казаки-разбойники",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
